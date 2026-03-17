@@ -1,0 +1,14 @@
+[project]
+name = "veristamp_v2"
+version = "0.1.0"
+description = "Digital stamps add on for productivity suite tools eg. Google Workspace"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.135.1",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.6",
+]
